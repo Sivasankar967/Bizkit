@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "BizKit",
+    "slug": "bizkit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "bizkit",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bizkit.app"
+    },
+    "android": {
+      "package": "com.bizkit.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "BizKit needs access to your photos to set your business logo."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "supabaseUrl": "",
+      "supabaseAnonKey": "",
+      "adminUpiId": "bizkit@upi",
+      "adminUpiName": "BizKit"
+    }
+  }
+}
